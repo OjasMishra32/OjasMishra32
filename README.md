@@ -35,10 +35,10 @@
 ### Latest work
 
 <!-- LATEST:START -->
-- [**lab11-OM-SP**](https://github.com/OjasMishra32/lab11-OM-SP) · Python · <sub>pushed 13 days ago</sub>
-- [**lucid_dreams**](https://github.com/OjasMishra32/lucid_dreams) · TypeScript · <sub>pushed 18 days ago</sub>
-- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed 19 days ago</sub><br>MyWebsite
-- [**applytwin**](https://github.com/OjasMishra32/applytwin) · Python · <sub>pushed 21 days ago</sub><br>Your job search on autopilot: finds every role that fits you, tailors...
+- [**lab11-OM-SP**](https://github.com/OjasMishra32/lab11-OM-SP) · Python · <sub>pushed 15 days ago</sub>
+- [**lucid_dreams**](https://github.com/OjasMishra32/lucid_dreams) · TypeScript · <sub>pushed 19 days ago</sub>
+- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed 21 days ago</sub><br>MyWebsite
+- [**applytwin**](https://github.com/OjasMishra32/applytwin) · Python · <sub>pushed 22 days ago</sub><br>Your job search on autopilot: finds every role that fits you, tailors...
 - [**volition**](https://github.com/OjasMishra32/volition) · Python · <sub>pushed 1 months ago</sub><br>Concept brain-controlled exoskeleton for paraplegia: CAD, 1 kHz control...
 <!-- LATEST:END -->
 

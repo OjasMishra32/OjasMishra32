@@ -35,11 +35,11 @@
 ### Latest work
 
 <!-- LATEST:START -->
-- [**lab11-OM-SP**](https://github.com/OjasMishra32/lab11-OM-SP) · Python · <sub>pushed 19 days ago</sub>
-- [**lucid_dreams**](https://github.com/OjasMishra32/lucid_dreams) · TypeScript · <sub>pushed 23 days ago</sub>
-- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed 25 days ago</sub><br>MyWebsite
-- [**applytwin**](https://github.com/OjasMishra32/applytwin) · Python · <sub>pushed 26 days ago</sub><br>Your job search on autopilot: finds every role that fits you, tailors...
-- [**volition**](https://github.com/OjasMishra32/volition) · Python · <sub>pushed 1 months ago</sub><br>Concept brain-controlled exoskeleton for paraplegia: CAD, 1 kHz control...
+- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed today</sub><br>MyWebsite
+- [**chaos**](https://github.com/OjasMishra32/chaos) · JavaScript · <sub>pushed today</sub><br>v9 demolition. Claude was here.
+- [**lab11-OM-SP**](https://github.com/OjasMishra32/lab11-OM-SP) · Python · <sub>pushed 20 days ago</sub>
+- [**lucid_dreams**](https://github.com/OjasMishra32/lucid_dreams) · TypeScript · <sub>pushed 24 days ago</sub>
+- [**applytwin**](https://github.com/OjasMishra32/applytwin) · Python · <sub>pushed 27 days ago</sub><br>Your job search on autopilot: finds every role that fits you, tailors...
 <!-- LATEST:END -->
 
 ### Research

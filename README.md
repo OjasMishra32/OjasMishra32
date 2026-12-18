@@ -16,7 +16,7 @@
 ### Currently
 
 - Building robotics AI tooling as a founding engineer at [Drift](https://godrift.ai/), backed by Antler
-- Running [Twinly](https://twinly.tech/), digital clones with 1,000+ active users (Z Fellows)
+- Running [Twinly](https://twinly.tech/), digital clones with 1,000+ active users
 - First-author robot control research at Carnegie Mellon's Xu Lab
 - Quantitative research at AlgoGators, a ~$500K AUM student fund
 
@@ -68,7 +68,7 @@ First author, with Prof. Min Xu and Dr. Xiaolong Wu at Carnegie Mellon. Validate
 
 ### Wins
 
-- Z Fellows, 10-builder cohort, and YC Startup School 2026
+- YC Startup School 2026
 - 1st place, YC Transpose (HIVE: computer vision that turns a workspace into task graphs)
 - 1st AI/ML and 1st DeepSpace, SwampHacks XII (Déjà View)
 - 2nd of 200+, Startup in a Weekend Philly (GlassBoxAI)

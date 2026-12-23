@@ -35,8 +35,8 @@
 ### Latest work
 
 <!-- LATEST:START -->
-- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed 4 days ago</sub><br>MyWebsite
-- [**chaos**](https://github.com/OjasMishra32/chaos) · JavaScript · <sub>pushed 14 days ago</sub><br>v9 demolition. Claude was here.
+- [**OjasvaMishraWebsite**](https://github.com/OjasMishra32/OjasvaMishraWebsite) · JavaScript · <sub>pushed 5 days ago</sub><br>MyWebsite
+- [**chaos**](https://github.com/OjasMishra32/chaos) · JavaScript · <sub>pushed 15 days ago</sub><br>v9 demolition. Claude was here.
 - [**lab11-OM-SP**](https://github.com/OjasMishra32/lab11-OM-SP) · Python · <sub>pushed 1 months ago</sub>
 - [**lucid_dreams**](https://github.com/OjasMishra32/lucid_dreams) · TypeScript · <sub>pushed 1 months ago</sub>
 - [**applytwin**](https://github.com/OjasMishra32/applytwin) · Python · <sub>pushed 1 months ago</sub><br>Your job search on autopilot: finds every role that fits you, tailors...
